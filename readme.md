@@ -43,7 +43,7 @@ pip install -r requirements.txt
 Verify installation
 python -c "from src.string_calculator import StringCalculator; print('✅ Setup successful!')"
 
-text
+
 
 ### Running Tests
 Run all tests
@@ -55,56 +55,27 @@ python -m pytest --cov=src --cov-report=html --cov-report=term-missing
 Run specific test
 python -m pytest test/test_string_calculator.py::TestStringCalculator::test_empty_string_returns_zero -v
 
-text
+
 
 ## 📊 Usage Examples
 
 from src.string_calculator import StringCalculator
 
 Create calculator instance
+
 calc = StringCalculator()
 
 Basic usage
-print(calc.add("")) # Output: 0
-print(calc.add("1")) # Output: 1
-print(calc.add("1,2,3")) # Output: 6
+- print(calc.add("")) # Output: 0
+- print(calc.add("1")) # Output: 1
+- print(calc.add("1,2,3")) # Output: 6
 
 Advanced features
-print(calc.add("1\n2,3")) # Output: 6 (newlines as delimiters)
-print(calc.add("//;\n1;2")) # Output: 3 (custom delimiter)
-print(calc.add("//[]\n12**3")) # Output: 6 (multi-char delimiter)
-print(calc.add("//[][%]\n1*2%3")) # Output: 6 (multiple delimiters)
+- print(calc.add("1\n2,3")) # Output: 6 (newlines as delimiters)
+- print(calc.add("//;\n1;2")) # Output: 3 (custom delimiter)
+- print(calc.add("//[]\n12**3")) # Output: 6 (multi-char delimiter)
+- print(calc.add("//[][%]\n1*2%3")) # Output: 6 (multiple delimiters)
 
-Number filtering (bonus feature)
-print(calc.add("2,1001")) # Output: 2 (1001 ignored)
-print(calc.add("1000,2")) # Output: 1002 (1000 allowed)
-
-Error handling
-try:
-calc.add("1,-2,3") # Raises: ValueError("negatives not allowed: -2")
-except ValueError as e:
-print(f"Error: {e}")
-
-text
-
-## 🏗️ Project Structure
-
-string-calculator-tdd/
-├── 📁 src/
-│ ├── init.py
-│ └── string_calculator.py # 🎯 Main implementation
-├── 📁 test/
-│ ├── init.py
-│ ├── conftest.py # 🔧 Test configuration
-│ └── test_string_calculator.py # 🧪 Comprehensive test suite
-├── 📁 htmlcov/ # 📊 Coverage reports
-├── 📁 screenshots/ # 📸 Evidence documentation
-├── 📄 pytest.ini # ⚙️ Pytest configuration
-├── 📄 requirements.txt # 📦 Dependencies
-├── 📄 .gitignore # 🚫 Git ignore rules
-└── 📄 README.md # 📖 This documentation
-
-text
 
 ## 🔄 TDD Methodology
 
@@ -162,16 +133,6 @@ This project follows strict **Red-Green-Refactor** cycles:
 - Multiple negative numbers
 - Malformed input handling
 
-## 📸 Screenshots & Evidence
-
-### Test Results
-![Test Results](screenshots/test-results.png)
-*All tests passing with comprehensive coverage*
-
-### Coverage Report
-![Coverage Report](screenshots/coverage-report.png)
-*Detailed coverage analysis showing 70% overall coverage*
-
 ## 🛠️ Development Commands
 
 Run tests with coverage
@@ -189,7 +150,7 @@ python -m pytest -x
 Watch for file changes (if pytest-watch installed)
 ptw -- --cov=src -v
 
-text
+
 
 ## 🎓 Software Craftsmanship Demonstrated
 
@@ -215,7 +176,7 @@ text
 pytest>=7.0.0
 pytest-cov>=4.0.0
 
-text
+
 
 ## 🏃‍♂️ Quick Demo
 
@@ -225,19 +186,26 @@ from src.string_calculator import StringCalculator
 calc = StringCalculator()
 
 print('=== String Calculator Demo ===')
+
 print(f'Empty string: calc.add("") = {calc.add("")}')
+
 print(f'Single number: calc.add("5") = {calc.add("5")}')
+
 print(f'Multiple numbers: calc.add("1,2,3") = {calc.add("1,2,3")}')
+
 print(f'Custom delimiter: calc.add("//;\n1;2;3") = {calc.add("//;\n1;2;3")}')
+
 print(f'With filtering: calc.add("2,1001") = {calc.add("2,1001")} (1001 ignored)')
 
 try:
-calc.add('1,-2,3')
-except ValueError as e:
-print(f'Negative handling: {e}')
-"
 
-text
+calc.add('1,-2,3')
+
+except ValueError as e:
+
+print(f'Negative handling: {e}')
+
+
 
 ## 🎯 Assessment Criteria Met
 
@@ -253,18 +221,10 @@ text
 
 ## 📞 Submission Details
 
-**Developer**: [Your Name]  
-**Email**: [Your Email]  
-**Assessment**: Incubyte TDD String Calculator Kata  
+**Developer**: Aamir dammad  
+
+**Email**: dammadfirstnameaamir@gmail.com
+
 **Date**: January 2025  
-**Repository**: [Your GitHub Repository URL]
 
-## 🔗 Additional Resources
-
-- [Incubyte TDD Assessment Guidelines](https://blog.incubyte.co/blog/tdd-assessment/)
-- [Original String Calculator Kata](https://osherove.com/tdd-kata-1)
-- [Test-Driven Development Guide](https://martinfowler.com/bliki/TestDrivenDevelopment.html)
-
----
-
-*This project demonstrates professional software development practices using Test-Driven Development methodology, showcasing the discipline and craftsmanship required for high-quality software engineering.*
+**Repository**: [\[Your GitHub Repository Link\]](https://github.com/NSQ1point0/string-calculator-tdd)
